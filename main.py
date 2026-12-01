@@ -3,7 +3,7 @@
 import os
 
 
-ENTRY = "Log, Friday 4:47 p.m.: I deleted the production backup. The restore runs Monday. My apology is queued behind it."
+ENTRY = "Friday at 4:47 p.m. I deleted the production backup. The only other copy was inside it."
 
 
 def main() -> None:
